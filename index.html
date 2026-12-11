@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body onload="initGallery()">
+  <header>
+    <h1>Accessible Interactive Photo Gallery</h1>
+    <p>Hover over an image with your mouse or use the <kbd>Tab</kbd> key to focus and preview each photo.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="preview-heading">
+      <h2 id="preview-heading">Image Preview</h2>
+      <div id="image" role="region" aria-live="polite">
+        Hover over or focus on an image below to display it here.
+      </div>
+    </section>
+
+    <section aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Gallery Thumbnails</h2>
+      <div class="gallery">
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+            alt="Mountain valley with a winding river and pine trees under soft morning light"
+            onmouseover="up(this)"
+            onmouseleave="unDO()"
+            onfocus="up(this)"
+            onblur="unDO()"
+          >
+          <figcaption>Mountain Valley</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+            alt="Sandy ocean shoreline with gentle waves rolling onto the beach"
+            onmouseover="up(this)"
+            onmouseleave="unDO()"
+            onfocus="up(this)"
+            onblur="unDO()"
+          >
+          <figcaption>Coastal Shoreline</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80"
+            alt="Sunlight filtering through tall green forest trees onto a woodland path"
+            onmouseover="up(this)"
+            onmouseleave="unDO()"
+            onfocus="up(this)"
+            onblur="unDO()"
+          >
+          <figcaption>Sunlit Forest</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80"
+            alt="Snow-dusted mountain peaks under a dark blue night sky with stars"
+            onmouseover="up(this)"
+            onmouseleave="unDO()"
+            onfocus="up(this)"
+            onblur="unDO()"
+          >
+          <figcaption>Starry Peaks</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80"
+            alt="Calm lake reflecting a wooden cabin and surrounding hills at dusk"
+            onmouseover="up(this)"
+            onmouseleave="unDO()"
+            onfocus="up(this)"
+            onblur="unDO()"
+          >
+          <figcaption>Lakeside Dusk</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=80"
+            alt="Golden desert sand dunes with wind-swept ridges under a clear sky"
+            onmouseover="up(this)"
+            onmouseleave="unDO()"
+            onfocus="up(this)"
+            onblur="unDO()"
+          >
+          <figcaption>Desert Dunes</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
